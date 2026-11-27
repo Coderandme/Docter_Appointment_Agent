@@ -1,0 +1,29 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local database (re-created from seed data)
+backend/data/*.db
+
+# Bot logs
+backend/logs/
+
+# Frontend
+node_modules/
+dist/
+
+# Not part of the project: the assignment brief and private interview notes
+SDE_Intern_Round1_Assignment.pdf
+private_notes/
+
+# Editor / OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ruff_cache/
