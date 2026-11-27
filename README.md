@@ -1,9 +1,6 @@
 # Sunrise Clinic: Voice AI Appointment Assistant
 
 A real-time voice receptionist that **checks doctor availability, books and cancels appointments**. Callers are identified only by the phone number they say out loud. A live dashboard shows the call, the doctors' slots and the appointments as the agent works.
-
-> **Demo video:** _link coming soon_
-
 ## Features
 
 - Voice pipeline built with **Pipecat**: browser mic → Silero VAD → ElevenLabs STT → Gemini → ElevenLabs TTS
